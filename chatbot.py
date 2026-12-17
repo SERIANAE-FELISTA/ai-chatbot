@@ -1,4 +1,3 @@
-"""Intent-recognition chatbot: TF-IDF features + logistic regression."""
 import json
 import random
 from pathlib import Path
