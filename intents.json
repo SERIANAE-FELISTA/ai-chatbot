@@ -1,0 +1,8 @@
+{
+ "greeting": {"examples": ["hi","hello","hey there","good morning","good afternoon","habari"], "responses": ["Hello! How can I help you?"]},
+ "courses": {"examples": ["what courses do you offer","which programmes are available","can I study IT","list of courses","what can I learn here"], "responses": ["We offer IT, Data Science and Software Engineering."]},
+ "fees": {"examples": ["how much are the fees","what is the tuition cost","how much do I pay","fee structure","price of the course"], "responses": ["Fees depend on the course. Please check with the finance office."]},
+ "admission": {"examples": ["how do I apply","admission requirements","I want to join","how to enroll","when is the next intake"], "responses": ["Apply online with your certificates. Intakes are in January and September."]},
+ "thanks": {"examples": ["thanks","thank you","asante","that was helpful","appreciate it"], "responses": ["You are welcome!"]},
+ "goodbye": {"examples": ["bye","goodbye","see you later","exit now","talk to you soon"], "responses": ["Goodbye!"]}
+}
